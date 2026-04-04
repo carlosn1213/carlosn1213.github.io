@@ -33,17 +33,17 @@ const CONFIG = {
       // To hide the `External Projects` section, keep it empty.
       projects: [
         {
-          title: '',
+          title: 'Genome Annotation Project',
           description:
-            '',
+            'Annotated a bacterial genome using Prokka and used 16S rRNA analysis for species identification.',
           imageUrl:
             '',
           link: '',
         },
         {
-          title: '',
+          title: 'Galaxy Workflow Analysis',
           description:
-            '',
+            'Completed quality control, trimming, assembly, and assembly evaluation of sequencing data using Galaxy.',
           imageUrl:
             '',
           link: '',
@@ -52,8 +52,8 @@ const CONFIG = {
     },
   },
   seo: {
-    title: 'Carlos Nunez Portfolio',
-    description: '',
+    title: 'Carlos Nunez | Biology Student',
+    description: 'Biology student at CSU Stanislaus with experience in bioinformatics, microbiology, and genome analysis.',
     imageURL: '',
   },
   social: {
@@ -83,12 +83,12 @@ const CONFIG = {
       '', // Empty fileUrl will hide the `Download Resume` button.
   },
   skills: [
-    'PCR',
-    'Microbiology',
     'Bioinformatics',
-    'Microbiome analysis',
-    'Genome assembly and annotation',
-    'Ornithology',
+    'Genome Assembly',
+    'Genome Annotation',
+    'Microbiology',
+    'Genetics',
+    'Galaxy',
   ],
   experiences: [
     {
@@ -175,7 +175,7 @@ const CONFIG = {
     snippetVersion: 6,
   },
   themeConfig: {
-    defaultTheme: 'lofi',
+    defaultTheme: 'coffee',
 
     // Hides the switch in the navbar
     // Useful if you want to support a single color mode
