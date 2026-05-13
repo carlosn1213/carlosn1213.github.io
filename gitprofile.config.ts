@@ -2,62 +2,76 @@
 
 const CONFIG = {
   github: {
-  username: 'carlosn1213', // Your GitHub org/user name. (This is the only required config)
+    username: 'carlosn1213',
   },
-  /**
-   * If you are deploying to https://<USERNAME>.github.io/, for example your repository is at https://github.com/arifszn/arifszn.github.io, set base to '/'.
-   * If you are deploying to https://<USERNAME>.github.io/<REPO_NAME>/,
-   * for example your repository is at https://github.com/arifszn/portfolio, then set base to '/portfolio/'.
-   */
+
   base: '/',
+
   projects: {
     github: {
-      display: true, // Display GitHub projects?
+      display: true,
       header: 'Github Projects',
-      mode: 'automatic', // Mode can be: 'automatic' or 'manual'
+      mode: 'automatic',
       automatic: {
-        sortBy: 'stars', // Sort projects by 'stars' or 'updated'
-        limit: 2, // How many projects to display.
+        sortBy: 'updated',
+        limit: 4,
         exclude: {
-          forks: false, // Forked projects will not be displayed if set to true.
-          projects: [], // These projects will not be displayed. example: ['arifszn/my-project1', 'arifszn/my-project2']
+          forks: false,
+          projects: [],
         },
       },
       manual: {
-        // Properties for manually specifying projects
-        projects: [], // List of repository names to display. example: ['arifszn/my-project1', 'arifszn/my-project2']
+        projects: [],
       },
     },
+
     external: {
-      header: 'My Projects',
-      // To hide the `External Projects` section, keep it empty.
+      header: 'Research & Bioinformatics Projects',
       projects: [
         {
           title: 'Genome Annotation Project',
           description:
-            'Annotated a bacterial genome using Prokka and used 16S rRNA analysis for species identification.',
-          imageUrl:
-            '',
+            'Annotated bacterial genomes using Prokka and performed 16S rRNA analysis for species identification and phylogenetic comparison.',
+          imageUrl: '',
           link: '',
         },
+
         {
           title: 'Galaxy Workflow Analysis',
           description:
-            'Completed quality control, trimming, assembly, and assembly evaluation of sequencing data using Galaxy.',
-          imageUrl:
-            '',
+            'Performed sequencing quality control, trimming, genome assembly, and assembly evaluation using FastQC, fastp, SPAdes, and QUAST in Galaxy.',
+          imageUrl: '',
+          link: '',
+        },
+
+        {
+          title: 'Microbial Genomics & Phylogeny',
+          description:
+            'Used TYGS, iTOL, BLAST, and genome analysis workflows to study microbial relationships and genomic features.',
+          imageUrl: '',
+          link: '',
+        },
+
+        {
+          title: 'Ecological Field Data Collection',
+          description:
+            'Collected and analyzed ecological and environmental data through field observations and biological surveys in California ecosystems.',
+          imageUrl: '',
           link: '',
         },
       ],
     },
   },
+
   seo: {
-    title: 'Carlos Nunez | Biology Student',
-    description: 'Biology student at CSU Stanislaus with experience in bioinformatics, microbiology, and genome analysis.',
+    title: 'Carlos Nunez | Biology & Bioinformatics Student',
+    description:
+      'Biology student at CSU Stanislaus with experience in bioinformatics, microbiology, genome analysis, ecological data collection, and programming.',
     imageURL: '',
   },
+
   social: {
-    linkedin: '',
+    linkedin: 'https://www.linkedin.com/in/carlos-nunez-41b711195/',
     x: '',
     mastodon: '',
     researchGate: '',
@@ -65,23 +79,24 @@ const CONFIG = {
     instagram: '',
     reddit: '',
     threads: '',
-    youtube: '', 
+    youtube: '',
     udemy: '',
     dribbble: '',
     behance: '',
     medium: '',
     dev: '',
-    stackoverflow: '', // example: '1/jeff-atwood'
+    stackoverflow: '',
     skype: '',
     telegram: '',
     website: 'https://carlosn1213.github.io',
     phone: '',
-    email: '',
+    email: 'rossco1213@gmail.com',
   },
+
   resume: {
-    fileUrl:
-      '', // Empty fileUrl will hide the `Download Resume` button.
+    fileUrl: '',
   },
+
   skills: [
     'Bioinformatics',
     'Genome Assembly',
@@ -89,23 +104,40 @@ const CONFIG = {
     'Microbiology',
     'Genetics',
     'Galaxy',
+    'Prokka',
+    'SPAdes',
+    'QUAST',
+    'FastQC',
+    'Python',
+    'Java',
+    'SQL',
+    'Excel',
+    'GIS',
+    'Ecological Data Collection',
+    'Public Health Event Coordination',
+    'Data Analysis',
+    'Sequence Analysis',
+    'Phylogenetics',
   ],
+
   experiences: [
     {
-      company: '',
-      position: '',
+      company: 'Bay Valley Tech',
+      position: 'IT Intern',
       from: '',
       to: '',
       companyLink: '',
     },
+
     {
-      company: '',
-      position: '',
+      company: 'CSU Stanislaus',
+      position: 'Biology Student Research & Laboratory Experience',
       from: '',
       to: '',
       companyLink: '',
     },
   ],
+
   certifications: [
     {
       name: '',
@@ -114,32 +146,16 @@ const CONFIG = {
       link: '',
     },
   ],
+
   educations: [
     {
-      institution: 'CSU Stanislaus',
+      institution: 'California State University, Stanislaus',
       degree: 'BS Biological Sciences',
       from: '',
       to: '',
     },
-    {
-      institution: '',
-      degree: '',
-      from: '',
-      to: '',
-    },
-    {
-      institution: '',
-      degree: '',
-      from: '',
-      to: '',
-    },
-    {
-      institution: '',
-      degree: '',
-      from: '',
-      to: '',
-    },
   ],
+
   publications: [
     {
       title: '',
@@ -147,48 +163,34 @@ const CONFIG = {
       journalName: '',
       authors: '',
       link: '',
-      description:
-        '',
-    },
-    {
-      title: '',
-      conferenceName: '',
-      journalName: '',
-      authors: '',
-      link: '',
-      description:
-        '',
+      description: '',
     },
   ],
-  // Display articles from your medium or dev account. (Optional)
+
   blog: {
-    source: '', // medium | dev
-    username: '', // to hide blog section, keep it empty
-    limit: 2, // How many articles to display. Max is 10.
+    source: '',
+    username: '',
+    limit: 2,
   },
+
   googleAnalytics: {
-    id: '', // GA3 tracking id/GA4 tag id UA-XXXXXXXXX-X | G-XXXXXXXXXX
+    id: '',
   },
-  // Track visitor interaction and behavior. https://www.hotjar.com
+
   hotjar: {
     id: '',
     snippetVersion: 6,
   },
+
   themeConfig: {
     defaultTheme: 'coffee',
 
-    // Hides the switch in the navbar
-    // Useful if you want to support a single color mode
     disableSwitch: false,
 
-    // Should use the prefers-color-scheme media-query,
-    // using user system preferences, instead of the hardcoded defaultTheme
     respectPrefersColorScheme: false,
 
-    // Display the ring in Profile picture
     displayAvatarRing: true,
 
-    // Available themes. To remove any theme, exclude from here.
     themes: [
       'light',
       'dark',
@@ -225,7 +227,6 @@ const CONFIG = {
       'procyon',
     ],
 
-    // Custom theme, applied to `procyon` theme
     customTheme: {
       primary: '#fc055b',
       secondary: '#219aaf',
@@ -237,7 +238,6 @@ const CONFIG = {
     },
   },
 
-  // Optional Footer. Supports plain text or HTML.
   footer: `Made with <a 
       class="text-primary" href="https://github.com/arifszn/gitprofile"
       target="_blank"
