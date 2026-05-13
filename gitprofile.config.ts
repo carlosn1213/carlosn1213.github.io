@@ -12,14 +12,17 @@ const CONFIG = {
       display: true,
       header: 'Github Projects',
       mode: 'automatic',
+
       automatic: {
         sortBy: 'updated',
         limit: 4,
+
         exclude: {
           forks: false,
           projects: [],
         },
       },
+
       manual: {
         projects: [],
       },
@@ -27,35 +30,54 @@ const CONFIG = {
 
     external: {
       header: 'Research & Bioinformatics Projects',
+
       projects: [
         {
           title: 'Genome Annotation Project',
+
           description:
             'Annotated bacterial genomes using Prokka and performed 16S rRNA analysis for species identification and phylogenetic comparison.',
+
           imageUrl: '',
           link: '',
         },
 
         {
           title: 'Galaxy Workflow Analysis',
+
           description:
             'Performed sequencing quality control, trimming, genome assembly, and assembly evaluation using FastQC, fastp, SPAdes, and QUAST in Galaxy.',
+
           imageUrl: '',
           link: '',
         },
 
         {
           title: 'Microbial Genomics & Phylogeny',
+
           description:
             'Used TYGS, iTOL, BLAST, and genome analysis workflows to study microbial relationships and genomic features.',
+
           imageUrl: '',
           link: '',
         },
 
         {
           title: 'Ecological Field Data Collection',
+
           description:
             'Collected and analyzed ecological and environmental data through field observations and biological surveys in California ecosystems.',
+
+          imageUrl: '',
+          link: '',
+        },
+
+        {
+          title: 'Independent Amplicon Analysis (DADA2)',
+
+          description:
+            'Completed a full microbiome amplicon sequencing workflow using DADA2 in Galaxy, including quality filtering, denoising, sequence merging, taxonomy assignment, alpha diversity, beta diversity, NMDS Bray-Curtis analysis, and taxonomic composition analysis of avian microbiome communities.',
+
           imageUrl: '',
           link: '',
         },
@@ -65,13 +87,16 @@ const CONFIG = {
 
   seo: {
     title: 'Carlos Nunez | Biology & Bioinformatics Student',
+
     description:
-      'Biology student at CSU Stanislaus with experience in bioinformatics, microbiology, genome analysis, ecological data collection, and programming.',
+      'Biology student at CSU Stanislaus with experience in bioinformatics, microbiology, microbial genomics, ecological data collection, and biological data analysis.',
+
     imageURL: '',
   },
 
   social: {
     linkedin: 'https://www.linkedin.com/in/carlos-nunez-41b711195/',
+
     x: '',
     mastodon: '',
     researchGate: '',
@@ -88,8 +113,11 @@ const CONFIG = {
     stackoverflow: '',
     skype: '',
     telegram: '',
+
     website: 'https://carlosn1213.github.io',
+
     phone: '',
+
     email: 'rossco1213@gmail.com',
   },
 
@@ -108,6 +136,16 @@ const CONFIG = {
     'SPAdes',
     'QUAST',
     'FastQC',
+    'DADA2',
+    'Amplicon Sequencing',
+    'Microbiome Analysis',
+    'Alpha Diversity Analysis',
+    'Beta Diversity Analysis',
+    'NMDS Bray-Curtis Analysis',
+    'Taxonomic Classification',
+    'Sequence Quality Control',
+    'Data Visualization',
+    'Microbial Community Analysis',
     'Python',
     'Java',
     'SQL',
@@ -123,17 +161,24 @@ const CONFIG = {
   experiences: [
     {
       company: 'Bay Valley Tech',
+
       position: 'IT Intern',
+
       from: '',
       to: '',
+
       companyLink: '',
     },
 
     {
-      company: 'CSU Stanislaus',
-      position: 'Biology Student Research & Laboratory Experience',
+      company: 'California State University, Stanislaus',
+
+      position:
+        'Biology Student Research & Laboratory Experience',
+
       from: '',
       to: '',
+
       companyLink: '',
     },
   ],
@@ -149,8 +194,11 @@ const CONFIG = {
 
   educations: [
     {
-      institution: 'California State University, Stanislaus',
+      institution:
+        'California State University, Stanislaus',
+
       degree: 'BS Biological Sciences',
+
       from: '',
       to: '',
     },
